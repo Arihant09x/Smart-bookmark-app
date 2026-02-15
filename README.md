@@ -129,6 +129,4 @@ During the development of this project, I encountered several interesting techni
 
 ---
 
-## 📜 License
 
-MIT License.
